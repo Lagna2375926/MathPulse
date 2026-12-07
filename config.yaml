@@ -1,0 +1,37 @@
+# MathPulse configuration: judgment calls live here, not in code (design principle P5).
+
+events:
+  openai722: "2026-10-06"   # OpenAI releases 722 manuscripts
+  alpoge: "2026-11-20"      # Alpöge's Riemann Hypothesis claim
+
+enums:
+  platform: [blog, mathoverflow, news, journal, society, video, podcast, social, forum, announcement]
+  source_type: [primary, expert, author_verification, reporting, social]
+  text_origin: [fetched, manual_transcript, abstract_only, manual_paste]
+  person_class: [mathematician, adjacent_academic, journalist, industry, other, organisation]
+  coi: [openai, anthropic, none]
+
+taxonomy:
+  areas: [number_theory, combinatorics, algebra_alg_geometry, analysis_pde, geometry_topology,
+          probability_statistics, logic_foundations_formal, applied_computational, math_education, whole_field]
+  activities: [conjecture, proof, verification, refereeing, teaching, publishing, careers_training, other]
+
+ingest:
+  min_chars: 200          # shorter text counts as a failed fetch
+  request_delay_s: 1.0    # 1 request per second
+  user_agent: "MathPulse/0.1 (hackathon research)"
+
+quotes:
+  near_match_ratio: 95    # rapidfuzz partial_ratio threshold for "near"
+
+credibility:
+  points: {mathematician: 3, adjacent_academic: 2, identifiable: 1, editorial: 1, firsthand: 1, domain_match: 1, hearsay: -2}
+  tiers: {high: 4, medium: 2}   # High >= 4, Medium 2-3, Low <= 1
+
+r2:
+  min_high_sources: 2
+
+llm:
+  model: "SET_ME"
+  prompt_version: "v1"
+  temperature: 0

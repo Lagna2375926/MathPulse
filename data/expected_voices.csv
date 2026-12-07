@@ -1,0 +1,43 @@
+source_id,person_id,mode,hint_quote
+S005,ORG_AHM,authored,"Releasing over 700 files at once is not a demonstration of scholarship, but a demonstration of power"
+S006,P_HARRIS,quoted,I will not be reading these papers
+S006,P_MARTIN,quoted,tossing the community a messy first draft and expecting us to clean it up
+S006,P_LOZANO,quoted,
+S006,P_ALPOGE,quoted,
+S007,P_LOZANO,authored,Why is OpenAI trying to solve hundreds of math problems to be released all at once?
+S008,P_TOWNSEND,quoted,I think that OpenAI should have announced the manuscripts that were lean verified first
+S008,P_SUTHERLAND,quoted,unhappy with how OpenAI has behaved up to this point
+S009,P_BLOOM,authored,
+S010,P_TAO,interviewed,
+S011,P_TAO,authored,mathematicians are hiding their problems
+S012,P_LICHTMAN,quoted,"the most significant AI-for-math achievement so far, by quite a margin"
+S012,P_RADZIWILL,quoted,horribly written
+S012,P_DUNN,quoted,The proof is a surprising synthesis of well-known ideas.
+S012,P_SARNAK,quoted,
+S012,P_SAWIN,quoted,we will still feel as far off from the full Riemann hypothesis as we were before
+S012,P_BLOOM,quoted,At this point nothing would surprise me.
+S014,P_XIE,authored,
+S015,P_ALPOGE,authored,it's obviously the most significant moment in mathematical history
+S016,P_OXBURY,quoted,This is a huge achievement and wonderful news if it turns out to be correct.
+S016,P_PRELLBERG,quoted,considerable caution is warranted
+S016,P_MAYNARD,quoted,I suspect that the proof will turn out to be correct
+S016,P_DAVENPORT,quoted,at the moment it is just a claim
+S016,P_YATES,quoted,a combination of excitement and caution
+S017,P_SUTHERLAND,quoted,the chance that anything is fishy here is approximately zero
+S018,P_SUTHERLAND,quoted,
+S018,P_BUZZARD,quoted,
+S019,P_RADZIWILL,quoted,"This certifies the statement as correct, but does not explain to us why it is correct."
+S019,P_KONTOROVICH,quoted,"In the technical sense, the proof is as robust as anything that we have."
+S019,P_WILLIAMS,quoted,That is not what has happened here.
+S020,P_MASULLO,quoted,we are still here. We are very much alive. We are not going anywhere.
+S020,P_BIRKBECK,quoted,
+S020,P_VAKIL,quoted,"it is all human, with no AI"
+S021,P_VAKIL,authored,
+S022,ORG_AHM,authored,"no human being can reasonably claim to be responsible for, or even to understand, such a document"
+S023,P_MAYNARD,interviewed,
+S023,P_SUTHERLAND,interviewed,
+S024,P_BLOOM,authored,
+S025,P_SLEIGHTHOLM,authored,This would be huge if correct.
+S026,P_GLAZER,authored,it's gonna compile
+S027,P_KHAITAN,authored,a human in the loop is still the best way to solve math problems with LLMs
+S028,P_RICHEMOND,authored,"unmistakably serious mathematics, yet completely unverified in human terms"

@@ -1,0 +1,35 @@
+person_id,name,aliases,affiliation,person_class,math_areas,coi,evidence_url,suggested_by,bio_50w,verified_by,notes
+P_TAO,Terence Tao,Terry Tao,UCLA,mathematician,analysis_pde;combinatorics;number_theory,none,TODO,manual,,,Fields Medal 2006
+P_HARRIS,Michael Harris,,Columbia University,mathematician,number_theory,none,TODO,manual,,,
+P_MARTIN,Ursula Martin,,University of Oxford,adjacent_academic,logic_foundations_formal,none,TODO,manual,,,Check: maths PhD but works in CS; could be mathematician
+P_LOZANO,Alvaro Lozano-Robledo,,University of Connecticut,mathematician,number_theory,none,TODO,manual,,,
+P_TOWNSEND,Alex Townsend,,Cornell University,mathematician,applied_computational,none,TODO,manual,,,
+P_SUTHERLAND,Andrew Sutherland,Drew Sutherland,MIT,mathematician,number_theory;logic_foundations_formal,none,TODO,manual,,,
+P_ALPOGE,Levent Alpöge,Levent Alpoge,Anthropic,mathematician,number_theory,anthropic,TODO,manual,,,Claimant; also commented on OpenAI release (rival lab)
+P_BLOOM,Thomas Bloom,Thomas F. Bloom,University of Manchester,mathematician,number_theory;combinatorics,none,TODO,manual,,,Runs erdosproblems.com
+P_LICHTMAN,Jared Duker Lichtman,,Stanford University,mathematician,number_theory,none,TODO,manual,,,
+P_RADZIWILL,Maksym Radziwiłł,Maksym Radziwill,New York University,mathematician,number_theory,none,TODO,manual,,,
+P_DUNN,Alexander Dunn,,Georgia Institute of Technology,mathematician,number_theory,none,TODO,manual,,,
+P_SARNAK,Peter Sarnak,,Princeton University / IAS,mathematician,number_theory;analysis_pde,none,TODO,manual,,,
+P_SAWIN,Will Sawin,,Princeton University,mathematician,number_theory;algebra_alg_geometry,none,TODO,manual,,,
+P_KONTOROVICH,Alex Kontorovich,,Rutgers University,mathematician,number_theory;logic_foundations_formal,none,TODO,manual,,,
+P_WILLIAMS,Lauren Williams,,Harvard University,mathematician,combinatorics;algebra_alg_geometry,none,TODO,manual,,,
+P_MAYNARD,James Maynard,,University of Oxford,mathematician,number_theory,none,TODO,manual,,,Fields Medal 2022
+P_OXBURY,Bill Oxbury,,Lancaster University,mathematician,algebra_alg_geometry,none,TODO,manual,,,
+P_PRELLBERG,Thomas Prellberg,,Queen Mary University of London,mathematician,combinatorics;probability_statistics,none,TODO,manual,,,
+P_DAVENPORT,James Davenport,,University of Bath,adjacent_academic,applied_computational,none,TODO,manual,,,Computer algebra; check if mathematician
+P_YATES,Kit Yates,,University of Bath,mathematician,applied_computational,none,TODO,manual,,,Mathematical biology
+P_BUZZARD,Kevin Buzzard,,Imperial College London,mathematician,number_theory;logic_foundations_formal,none,TODO,manual,,,
+P_VAKIL,Ravi Vakil,,Stanford University; AMS President,mathematician,algebra_alg_geometry,none,TODO,manual,,,
+P_MASULLO,Alessandro Masullo,Alessandro Maria Masullo,Stanford University (postdoc),mathematician,number_theory,none,TODO,manual,,,
+P_BIRKBECK,Chris Birkbeck,,University of East Anglia,mathematician,number_theory,none,TODO,manual,,,
+P_SLEIGHTHOLM,Ellie Sleightholm,,Cambridge DAMTP (PhD student),other,applied_computational,none,TODO,manual,,,PhD student: fails PhD/3-papers rule unless papers found
+P_GLAZER,Elliot Glazer,,Epoch AI (lead mathematician),mathematician,logic_foundations_formal,none,https://epoch.ai/latest/frontiermath-competition-setting-benchmarks-for-ai-evaluation,manual,,,Harvard maths PhD (set theory) per Epoch bio. Epoch is OpenAI-funded.
+P_KHAITAN,Ayush Khaitan,,Princeton Language and Intelligence,other,,none,TODO,manual,,,Unverified; stays other until checked
+P_RICHEMOND,Pierre Richemond,,Cohere,industry,,none,TODO,manual,,,AI researcher
+P_XIE,Ying Xie,,Kennesaw State University (Computer Science),adjacent_academic,,none,https://facultyweb.kennesaw.edu/yxie2/,manual,,,
+P_KAKAES,Konstantin Kakaes,,Quanta Magazine,journalist,,none,TODO,manual,,,
+P_BRUMFIEL,Geoff Brumfiel,,NPR,journalist,,none,TODO,manual,,,
+ORG_OPENAI,OpenAI,,OpenAI,organisation,,openai,https://openai.com,manual,,,
+ORG_LEAN,Lean FRO and Mathlib Initiative,Lean FRO;Mathlib,Lean FRO / Mathlib,organisation,logic_foundations_formal,none,TODO,manual,,,
+ORG_AHM,Association for Human Mathematics,AHM,"AHM (1,000+ members)",organisation,whole_field,none,https://tally.so/r/zxkYk8,manual,,,Mathematicians' body; one voice

@@ -1,0 +1,17 @@
+url,title,reason
+https://philpapers.org/,The Invalidity of Alpöge's Proof of the Riemann Hypothesis (Nielsen),contradicts certified Lean check; author not a verified mathematician
+https://aiweekly.co/,'nature.com web signal' summaries,AI-generated rewrite; cite the Nature original instead
+https://hyper.ai/en/stories/94ef132977f75f196feae4dc1169895e,'Tao backs boycott' headline,overstates source: Tao reposted the AHM statement; Lean figure conflicts with Nature
+https://aiweekly.co/alerts/terence-tao-goes-on-a-war-footing-over-openai-math-dump,Summary of NYT Tao interview,numbers clash with all other reports; likely mixes two events
+tech-insider.org; fourweekmba.com; econotimes.com; explainx.ai; pasqualepillitteri.it; remio.ai; braindetox.kr,Aggregator / SEO pages,content farm; used only as pointers to originals
+levelup.gitconnected.com; pub.towardsai.net,Member-only Medium posts,login-walled; anonymous authors
+mindstudio.ai; digitalapplied.com; welcome.ai; datacamp.com,Vendor marketing blogs,no new info; no named expert
+(via Nature summary),Unnamed physicist: 'slopocalypse',anonymous
+https://eu.36kr.com/en/p/3914508085089669,Translated reposts of Tao/Gowers remarks,no new info; use originals
+https://www.physicsforums.com/posts/7329011/,Physics Forums thread,pseudonymous posters (not identifiable)
+https://tech.slashdot.org/story/26/11/21/028221/,Slashdot thread,pseudonymous posters (not identifiable)
+https://news.ycombinator.com/,Hacker News thread on the release,pseudonymous posters; exact thread URL not found
+https://terrytao.wordpress.com/2026/09/11/a-severe-misalignment-of-ai-in-mathematics/,A Severe Misalignment of AI in Mathematics (25 Fields medallists),predates event (11 Sep); background only
+https://gowers.wordpress.com/2026/09/17/why-i-didnt-sign-the-fields-medallists-letter/,Gowers: Why I didn't sign the letter,predates event (17 Sep); background only
+https://www.anthropic.com/research/riemann-zeta,Anthropic: 41.6% -> 67.2% of zeta zeros,predates event (Aug); background only
+https://www.daniellitt.com/,Daniel Litt reaction,exact statement not found yet; add back once his own post is located
