@@ -53,10 +53,5 @@ If ingest can't get a page (paywall, X post, video), paste the public text into 
 ## Failed attempts
 See [`FAILED_ATTEMPTS.md`](FAILED_ATTEMPTS.md). Updated throughout the day.
 
-## Team contributions
-- **Person A (Data lead):** _three sentences here_
-- **Person B (Pipeline lead):** _three sentences here_
-- **Person C (App and docs lead):** _three sentences here_
-
 ## AI assistance
 We used Claude to search for and draft the initial source register, and to write `fetch.py` and the docs. Every source was opened and checked by a team member. Author classes were confirmed against faculty pages. Details are in `REPORT.md`.
